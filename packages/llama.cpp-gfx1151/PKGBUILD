@@ -4,14 +4,16 @@
 pkgname=llama.cpp-gfx1151
 _pkgname=${pkgname%%-gfx1151}
 pkgver=b13792
-pkgrel=1
+pkgrel=2
 pkgdesc="Port of Facebook's LLaMA model in C/C++ (Optimized for gfx1151, ROCm + Vulkan)"
 arch=(x86_64)
 url='https://github.com/ggml-org/llama.cpp'
 license=('MIT')
 depends=(
   curl
-  gcc-libs
+  libgcc
+  libstdc++
+  libgomp
   glibc
   python
   openmp

@@ -4,14 +4,16 @@
 pkgname=llama.cpp-hip
 _pkgname="${pkgname%-hip}"
 pkgver=b12464
-pkgrel=1
+pkgrel=2
 pkgdesc="Port of Facebook's LLaMA model in C/C++ (with AMD ROCm optimizations)"
 arch=(x86_64 armv7h aarch64)
 url='https://github.com/ggml-org/llama.cpp'
 license=('MIT')
 depends=(
   curl
-  gcc-libs
+  libgcc
+  libstdc++
+  libgomp
   glibc
   hip-runtime-amd
   hipblas
